@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://labienpaga.vilanovailageltru.info/sitemap.xml
+Sitemap: https://la-bien-paga.vilanovailageltru.info/sitemap.xml

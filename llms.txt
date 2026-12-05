@@ -1,10 +1,10 @@
 # Restaurant La Bien Pagá
 
-> Botiga a Plaça Soler i Carbonell, 5, Vilanova i la Geltrú. La Bien Pagá, amb atenció directa i telèfon de contacte.
+> Botiga a Plaça Soler i Carbonell, 5, , Vilanova i la Geltrú. La Bien Pagá, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-La Bien Pagá és botiga a Plaça Soler i Carbonell, 5, a Vilanova i la Geltrú.
+La Bien Pagá és botiga a Plaça Soler i Carbonell, 5, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://labienpaga.vilanovailageltru.info/) — default
-- [Español](https://labienpaga.vilanovailageltru.info/es/)
-- [English](https://labienpaga.vilanovailageltru.info/en/)
+- [Català](https://la-bien-paga.vilanovailageltru.info/) — default
+- [Español](https://la-bien-paga.vilanovailageltru.info/es/)
+- [English](https://la-bien-paga.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://labienpaga.vilanovailageltru.info
-- Sitemap: https://labienpaga.vilanovailageltru.info/sitemap.xml
+- Home: https://la-bien-paga.vilanovailageltru.info
+- Sitemap: https://la-bien-paga.vilanovailageltru.info/sitemap.xml
