@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'un mostrador amb cafè, pastissos i un cartell de la carta">
+  <title>Il·lustració d'un mostrador amb cafè, pastissos i un cartell de la carta</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcf9f5"/>
+      <stop offset="1" stop-color="#fbf6ef"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6ac93"/>
+      <stop offset="1" stop-color="#9c8773"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eee4d9"/>
+      <stop offset="1" stop-color="#decab6"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9d6130"/>
+      <stop offset="1" stop-color="#6c4220"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#3e2e27" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#a58f7a" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#a58f7a" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#ece7e1" stroke="#a58f7a" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#e1bda0"/>
+  <circle cx="676" cy="132" r="10" fill="#c0763a"/>
+
+  <!-- counter -->
+  <rect x="352" y="352" width="404" height="18" rx="6" fill="#9d6130"/>
+  <path d="M366 370h376v96H366Z" fill="url(#counter)"/>
+  <path d="M366 396h376" stroke="#7f4e26" stroke-width="3"/>
+  <!-- cups -->
+  <g>
+    <path d="M402 352v-30h44v30" fill="#fbf6ef" stroke="#3e2e27" stroke-width="3"/>
+    <ellipse cx="424" cy="322" rx="22" ry="6" fill="#56351a"/>
+    <path d="M424 300c-6-8 6-12 0-20" stroke="#877d78" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M470 352v-24h38v24" fill="#fbf6ef" stroke="#3e2e27" stroke-width="3"/>
+    <ellipse cx="489" cy="328" rx="19" ry="5" fill="#56351a"/>
+  </g>
+  <!-- cake dome -->
+  <g>
+    <rect x="556" y="330" width="76" height="22" rx="4" fill="#fbf6ef" stroke="#3e2e27" stroke-width="3"/>
+    <path d="M562 330a32 26 0 0 1 64 0Z" fill="#d5a57d" stroke="#3e2e27" stroke-width="3"/>
+  </g>
+  <!-- menu board -->
+  <rect x="628" y="236" width="124" height="104" rx="6" fill="#312018"/>
+  <g stroke="#fcf8f2" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M648 260h84M648 282h66M648 304h76M648 322h52"/>
+  </g>
+  <!-- pendant lamps -->
+  <g stroke="#3e2e27" stroke-width="2">
+    <path d="M420 0v96M540 0v78"/>
+  </g>
+  <path d="M392 96h56l-8 26h-40Z" fill="#c0763a" opacity=".9"/>
+  <path d="M514 78h52l-7 24h-38Z" fill="#241209" opacity=".85"/>
+  <!-- plant -->
+  <g>
+    <path d="M716 448v-34" stroke="#6f4422" stroke-width="4"/>
+    <path d="M716 424c-18-8-26-22-24-34 14 2 24 12 24 24Z" fill="#a96833"/>
+    <path d="M716 414c18-10 26-24 24-36-14 2-24 14-24 26Z" fill="#ce9465"/>
+    <path d="M700 448h34l-5 26h-24Z" fill="#6c4220"/>
+  </g>
+</svg>
